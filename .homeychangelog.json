@@ -64,5 +64,8 @@
   },
   "1.4.5": {
     "en": "Update dependencies"
+  },
+  "1.4.6": {
+    "en": "Added new device type to OJA"
   }
 }
