@@ -127,7 +127,7 @@ module.exports = class MyDriver extends Homey.Driver {
 
             if (houseInfo && Array.isArray(houseInfo.deviceList)) {
               return houseInfo.deviceList
-                .filter(device => device.deviceTypeCode === 75)
+                .filter(device => device.deviceTypeCode === 75 || device.deviceTypeCode === 24)
                 .map(device => ({
                   name: device.deviceName,
                   data: {
@@ -155,8 +155,6 @@ module.exports = class MyDriver extends Homey.Driver {
         const allDevices = devicesPerHouse.flat();
 
         return allDevices;
-
-        throw new Error('No E27 devices found in any houses.');
       } catch (error) {
         this.log('Error during device listing:', error);
         throw new Error('Failed to list devices. Please try again.');
