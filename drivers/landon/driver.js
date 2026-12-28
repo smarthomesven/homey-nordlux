@@ -155,8 +155,8 @@ module.exports = class LANDONDriver extends Homey.Driver {
                     store: {
                       ...commonStore,
                       part: 'major',
-                      lightType: LIGHT_TYPE_MAJOR,
-                      ringNum: RING_NUM_MAJOR,
+                      lightType: 2,
+                      ringNum: 1,
                     },
                   });
 
@@ -169,8 +169,8 @@ module.exports = class LANDONDriver extends Homey.Driver {
                     store: {
                       ...commonStore,
                       part: 'border',
-                      lightType: LIGHT_TYPE_BORDER,
-                      ringNum: RING_NUM_BORDER,
+                      lightType: 3,
+                      ringNum: 2,
                     },
                   });
                 });
