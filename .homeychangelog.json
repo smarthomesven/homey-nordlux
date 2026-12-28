@@ -67,5 +67,8 @@
   },
   "1.4.6": {
     "en": "Added new device type to OJA"
+  },
+  "1.5.0": {
+    "en": "Added A60 Colour and LANDON, updated dependencies"
   }
 }
