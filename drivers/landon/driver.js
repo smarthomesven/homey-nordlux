@@ -177,6 +177,10 @@ module.exports = class LANDONDriver extends Homey.Driver {
             }
           } catch (err) {
             this.log(`Failed to fetch info for house ${house.houseId}:`, err);
+            this.log(`Message: ${err.message}`);
+            if (err.response && err.response.data) {
+              this.log(`Response data: ${JSON.stringify(err.response.data)}`);
+            }
           }
           return [];
         });
@@ -189,6 +193,10 @@ module.exports = class LANDONDriver extends Homey.Driver {
         return allDevices;
       } catch (error) {
         this.log('Error during device listing:', error);
+        this.log(`Message: ${error.message}`);
+        if (error.response && error.response.data) {
+          this.log(`Response data: ${JSON.stringify(error.response.data)}`);
+        }
         throw new Error('Failed to list devices. Please try again.');
       }
     });

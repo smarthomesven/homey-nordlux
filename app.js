@@ -76,7 +76,6 @@ module.exports = class NordluxApp extends Homey.App {
               ...commonPayload,
               houseId: house.houseId,
             });
-            this.log('Data:', statusData);
             if (statusData && Array.isArray(statusData.deviceList)) {
               statusByDeviceId = statusData.deviceList.reduce((acc, status) => {
                 acc[status.deviceId] = status;
