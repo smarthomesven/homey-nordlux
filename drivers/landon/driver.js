@@ -126,7 +126,7 @@ module.exports = class LANDONDriver extends Homey.Driver {
             });
             const devices = [];
             if (houseInfo && Array.isArray(houseInfo.deviceList)) {
-              return houseInfo.deviceList
+              houseInfo.deviceList
                 .filter(device => device.deviceTypeCode === 65)
                 .forEach((device) => {
                   const roomCode = houseInfo.roomList.find(room => room.roomId === device.roomId)?.roomCode || '';
@@ -173,6 +173,7 @@ module.exports = class LANDONDriver extends Homey.Driver {
                     },
                   });
                 });
+              return devices;
             }
           } catch (err) {
             this.log(`Failed to fetch info for house ${house.houseId}:`, err);
