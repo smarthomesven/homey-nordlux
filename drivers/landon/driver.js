@@ -126,6 +126,7 @@ module.exports = class LANDONDriver extends Homey.Driver {
             });
             const devices = [];
             if (houseInfo && Array.isArray(houseInfo.deviceList)) {
+              this.log(`Filtered results: ${houseInfo.deviceList.filter(device => device.deviceTypeCode === 65).length} devices of type 65 found in house ${house.houseId}`);
               houseInfo.deviceList
                 .filter(device => device.deviceTypeCode === 65)
                 .forEach((device) => {
