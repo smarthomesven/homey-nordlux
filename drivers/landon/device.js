@@ -12,7 +12,7 @@ module.exports = class LANDONDevice extends Homey.Device {
   async onInit() {
     this.log('LANDON has been initialized');
     this._houseId = this.getData().houseId;
-    this._deviceId = this.getData().id;
+    this._deviceId = this.getData().id.replace(/-(major|border)$/i, '');
     this._roomId = this.getStoreValue('roomId');
     this._roomCode = this.getStoreValue('roomCode');
     this._conAddress = this.getStoreValue('address');
@@ -25,6 +25,7 @@ module.exports = class LANDONDevice extends Homey.Device {
         const token = this.homey.settings.get('token');
         const accountId = this.homey.settings.get('accountId');
         const uniqueIndication = this.homey.settings.get('indication');
+
 
         const payload = {
           addressType: 0,
