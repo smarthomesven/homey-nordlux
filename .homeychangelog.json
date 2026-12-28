@@ -79,5 +79,8 @@
   },
   "1.5.3": {
     "en": "Fixed LANDON pairing"
+  },
+  "1.5.4": {
+    "en": "Fixed controls for LANDON"
   }
 }
