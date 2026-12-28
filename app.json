@@ -48,6 +48,56 @@
   "drivers": [
     {
       "name": {
+        "en": "A60 Colour"
+      },
+      "class": "light",
+      "capabilities": [
+        "onoff",
+        "dim",
+        "light_temperature",
+        "light_hue",
+        "light_saturation",
+        "light_mode"
+      ],
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "cloud"
+      ],
+      "images": {
+        "small": "/drivers/a60-colour/assets/images/small.png",
+        "large": "/drivers/a60-colour/assets/images/large.png",
+        "xlarge": "/drivers/a60-colour/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "login"
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          },
+          "options": {
+            "singular": false
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "repair": [
+        {
+          "id": "login"
+        }
+      ],
+      "id": "a60-colour"
+    },
+    {
+      "name": {
         "en": "E14 Globe"
       },
       "class": "light",
@@ -378,6 +428,53 @@
         }
       ],
       "id": "gu10-plastic"
+    },
+    {
+      "name": {
+        "en": "LANDON"
+      },
+      "class": "light",
+      "capabilities": [
+        "onoff",
+        "dim",
+        "light_temperature"
+      ],
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "cloud"
+      ],
+      "images": {
+        "small": "/drivers/landon/assets/images/small.png",
+        "large": "/drivers/landon/assets/images/large.png",
+        "xlarge": "/drivers/landon/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "login"
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          },
+          "options": {
+            "singular": false
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "repair": [
+        {
+          "id": "login"
+        }
+      ],
+      "id": "landon"
     },
     {
       "name": {
